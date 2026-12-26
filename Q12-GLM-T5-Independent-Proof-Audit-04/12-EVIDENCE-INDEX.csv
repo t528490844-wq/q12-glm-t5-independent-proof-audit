@@ -1,0 +1,19 @@
+conclusion_id,conclusion,source_package,source_file,sha256_or_note,evidence_scope,glm_status
+E-01,T4站点185/186件SHA一致(唯一失配14-json=1ce622d8.. vs 02b11e6b..),T4,20-SHA256SUMS.txt + 本轮下载实测,d9cfbbd2b819b6c98b111e71031e26bee2a5ccbcc360f2f182b94252d5dd6387,全量,一致(与T5-FROZEN-01互证)
+E-02,T5门禁结论NOT PASS,T5,00-T5-READ-FIRST.md / 07-OBLIGATION-MATRIX-AND-GATE-CONVERGENCE.md,见T5快照.sha,声明层+复核层,一致
+E-03,HEAD次数界PROVEN(36紧/II=6/统一36),T5,04-HEAD-RESULTANT-DEGREE-AND-PROOF-CHAIN-AUDIT.md + t5_head_independent.py,见T5快照.sha,独立构造复算+12组特化,PARTIAL->研究层PROVEN有据
+E-04,HEAD全参数族NOT PROVEN,T5,04 md §3.4,见T5快照.sha,声明,维持
+E-05,CLAV I0双向恒等式PROVEN(10状态机检),T5,05-CLAV-PROOF-CLOSURE-AUDIT.md + t5_clav_stratification.py,见T5快照.sha,一般闭集层,确认
+E-06,CLAV算法层NOT PROVEN,T5,05 md §4.3(九项判定),见T5快照.sha,声明,维持
+E-07,HAND镜像等距PROVEN+20/20非凸PROVEN,T5,06-HAND-LR-PROOF-CLOSURE-AUDIT.md + t5_hand_symmetry_and_capsules.py,见T5快照.sha,显式引理,确认(闭合GLM上轮F-R4A-02)
+E-08,binary64旋转非等距4.35E-17,T5,06 md §5.3,见T5快照.sha,精确十进制展开,确认
+E-09,TORSO 15/15证书级一致,T5,02-TORSO-INDEPENDENCE-AND-15CASES-AUDIT.md + EXECUTION-SUMMARY.json,输入SHA 4de0e8a3..与T4同源,案例级+证书级,确认
+E-10,TORSO全域NOT PROVEN(4项最小缺口),T5,03-TORSO-GLOBAL-CANDIDATE-GAP.md,见T5快照.sha,声明,维持
+E-11,216矩阵L1=216/L2=60/L3=216/L4=0/L5=0,T4+T5,10-144-obligation-matrix.json(冻结T4) + GLM逐格复数,见T4快照20-SHA256SUMS,逐格复数,一致(PASS数字层)
+E-12,T2 RUN-PASSED误读已制度化纠正,T4+T5,10 md no_promotion_rule + t3-baseline-data/status-dictionary.json,见T4快照,制度层,确认
+E-13,上游8类真实性问题CONFIRMED,T3+T4,12-execution-logs/matrix-authenticity/audit_experiments_results.json,见T4快照,实验层,维持
+E-14,WRISTxFOREARM重叠无处置,T2-T5,09-CROSS-PART-COMPOSITION-PROOF.md(T4)无点名,见T4快照,缺失,NOT-PROVEN(持续缺口)
+E-15,G2早期包18/18 PROVEN 0 OPEN不匹配,G2历史包,REVIEW-MANIFEST.json+第一轮第一手基准,22beede3..(README),历史证据,记录不采用
+E-16,T5站点平面化118条目不可按路径核验,T5,19-manifest.json vs 平铺URL实测,本轮下载实测,F-T5A-01,UNVERIFIED(如实标记)
+E-17,T4本地冻结364件vs站点362+2口径差,T5,01-FROZEN-INPUT-AND-DEFECT-AUDIT.md §1.1,见T5快照,F-T5A-02,轻微记录
+E-18,-03 v2 144/144与L2=60对账未完成,T2-T5,01-HISTORICAL-EVIDENCE-TRACE.md 对账行,见各包,GAP-6延续,待Owner裁定

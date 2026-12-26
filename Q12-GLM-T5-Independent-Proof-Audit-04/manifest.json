@@ -1,0 +1,86 @@
+{
+  "task": "Q12-GLM-T5-INDEPENDENT-PROOF-AUDIT-04",
+  "generated": "2026-12-26",
+  "isolated_output_dir": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/deliver/v035/s151/Q12-GLM-T5-Independent-Proof-Audit-04",
+  "research_input": "六套 Owner 指定公开固定材料（历史追踪/第二轮/第三轮/T4/T5/G2 历史包），设备端直连下载并 SHA 记录；T5 站点平面化致 118 manifest 条目不可按路径核验（F-T5A-01 已标记）",
+  "scope_note": "只读独立审计。未运行任何 Q-12 数学算法或测试、未重放历史运行、未扫描或介入开发 T6 工作区、未修改任何生产文件/冻结包/历史交付。G-P2F-PROOF 维持 NOT PASS；本任务不授予任何生产实施权限，完成后立即停止。",
+  "file_count": 15,
+  "files": [
+    {
+      "path": "00-GLM-READ-FIRST.md",
+      "bytes": 3381,
+      "sha256": "7af2120c0f8b0b97bf39a731a2f538768856aefbf6fd450388c8eb69bbe92f19"
+    },
+    {
+      "path": "01-HISTORICAL-EVIDENCE-TRACE.md",
+      "bytes": 4049,
+      "sha256": "4ee1b7184a57ff7a7056ec180c792035b0c085f8291bb31b5b2de5a79e1577d7"
+    },
+    {
+      "path": "02-TORSO-INDEPENDENT-AUDIT.md",
+      "bytes": 2586,
+      "sha256": "f638fc921053aee0f642d45537ac9148bc7b37c7b6e0be52870b5408eff6a568"
+    },
+    {
+      "path": "03-HEAD-INDEPENDENT-AUDIT.md",
+      "bytes": 2299,
+      "sha256": "284c8b92e27494140967873b70ff873e54a6d327eb298c09088fff893a580e03"
+    },
+    {
+      "path": "04-CLAV-INDEPENDENT-AUDIT.md",
+      "bytes": 2088,
+      "sha256": "bdec9791439861ca415ebcda7cbb2efd63467cf59b3110b541fa94466897eab7"
+    },
+    {
+      "path": "05-HAND-LR-INDEPENDENT-AUDIT.md",
+      "bytes": 2321,
+      "sha256": "b1f0abce55d98cef4134a137cc0ae24283e9f6b375c78f5414c9d7a755ea0e7c"
+    },
+    {
+      "path": "06-18-PARTS-COMPOSITION-AUDIT.md",
+      "bytes": 2030,
+      "sha256": "918ff682ba4f1b7e9d8deedffdd6c576af3255feff805952d53e9409c3146af3"
+    },
+    {
+      "path": "07-216-OBLIGATION-RECHECK.csv",
+      "bytes": 19635,
+      "sha256": "2f3d8897f0c720aa27233e1c8a506c225f51bd9bd741643b73153d5b29d95b70"
+    },
+    {
+      "path": "08-14-GATE-INDEPENDENT-RECHECK.md",
+      "bytes": 1854,
+      "sha256": "934f8ea4f61e58ca32e42c10123da92191ebed83c4150b1e617997521361d9b7"
+    },
+    {
+      "path": "09-RUNNER-AND-TEST-TRUTHFULNESS.md",
+      "bytes": 2498,
+      "sha256": "d76b8717f7c00d8d06beda425e658becdb89f28ce70a681fe701ae867656a0a8"
+    },
+    {
+      "path": "10-COUNTEREXAMPLE-AND-FAILURE-REGISTER.md",
+      "bytes": 2000,
+      "sha256": "83c1b8c9fcfcef4b84a85417731b1cbd157682b5ffb18926ea718620c0873e45"
+    },
+    {
+      "path": "11-MATHEMATICAL-PROOF-GAP-REGISTER.md",
+      "bytes": 1911,
+      "sha256": "572c8b617fd6191f1ed41a6c3beee71697911d266b82c7689c8dc9fbd637abc3"
+    },
+    {
+      "path": "12-EVIDENCE-INDEX.csv",
+      "bytes": 2663,
+      "sha256": "3eeee21b36f463ff608e05c9623dbb7f66875eaa57b14dc63eb7e09a669c1a63"
+    },
+    {
+      "path": "13-INDEPENDENT-VERIFICATION-LOG.md",
+      "bytes": 1594,
+      "sha256": "4fb52302daed89fe9be841e534b0698622ba330dced4ca0812f823e6e481ef17"
+    },
+    {
+      "path": "14-FINAL-GATE-VERDICT.md",
+      "bytes": 3492,
+      "sha256": "c023421fe4a3353eb78066894237a0c7f76bc07b3e1f5ad6bd180c126e91855c"
+    }
+  ],
+  "self_note": "manifest.json 与 SHA256SUMS.txt 自身不含于文件清单。"
+}
